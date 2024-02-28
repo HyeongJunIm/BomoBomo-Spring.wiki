@@ -2,6 +2,7 @@
 
 <h2>MyPage</h2>
 
-<details><summary>SitterMatch&PayMent</summary>
 
-</details>
+- SitterMatch&PayMent
+
+
