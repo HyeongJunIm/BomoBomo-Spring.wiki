@@ -3,6 +3,8 @@
 <h2>MyPage</h2>
 
 
-- SitterMatch&PayMent
+<details><summary>MyPage function</summary>
 
+- [[SitterMatch&PayMent]]
 
+</details>
